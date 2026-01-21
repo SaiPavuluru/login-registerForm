@@ -1,0 +1,163 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Page background center */
+body {
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main wrapper */
+div {
+  width: 100%;
+}
+
+/* Card (form container) */
+form {
+  background: #ffffff;
+  max-width: 420px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Headings */
+h1,
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4e73df;
+  box-shadow: 0 0 0 2px rgba(78, 115, 223, 0.2);
+}
+
+/* ===================== */
+/* PERFECT GENDER LAYOUT */
+/* ===================== */
+
+.gender-group {
+  margin-bottom: 8x;
+}
+
+.gender-options {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-top: 8px;
+}
+
+.gender-options label {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.gender-options input[type="radio"] {
+  width: auto;
+  margin: 0;
+  accent-color: #4e73df;
+  cursor: pointer;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 11px;
+  background: #4e73df;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #2e59d9;
+}
+
+/* Links */
+a {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+  text-decoration: none;
+  color: #1cc88a;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ================= */
+/* USER LIST PAGE */
+/* ================= */
+
+ul {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 0;
+}
+
+li {
+  list-style: none;
+  background: #ffffff;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+li p {
+  margin: 5px 0;
+  color: #333;
+}
+
+/* =============== */
+/* MOBILE SUPPORT */
+/* =============== */
+@media (max-width: 600px) {
+  form {
+    width: 92%;
+    padding: 20px;
+  }
+
+  ul {
+    width: 92%;
+  }
+}
